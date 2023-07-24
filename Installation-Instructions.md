@@ -4,11 +4,10 @@ MATLAB®](https://www.mathworks.com/products/matlab.html),
 [Simulink®](https://www.mathworks.com/products/simulink.html) and [HDL
 Coder™](https://mathworks.com/products/hdl-coder.html).
 
-Install [LabVIEW Full or Professional Development Systems](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html#443865)
-, [LabVIEW FPGA Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-fpga-module.html#411423),
-[NI R Series Multifunction RIO LabVIEW Support](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html#442612),
-and [IP to FPGA Conversion
-Utility](https://www.ni.com/en-us/support/downloads/software-products/download.ip-to-fpga-conversion-utility.html#460214).
+Install [LabVIEW Full or Professional Development Systems](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
+, [LabVIEW FPGA Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-fpga-module.html),
+[NI R Series Multifunction RIO LabVIEW Support](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html), [FlexRio](https://www.ni.com/en-in/support/downloads/drivers/download.flexrio.html) and [IP to FPGA Conversion
+Utility](https://www.ni.com/en-us/support/downloads/software-products/download.ip-to-fpga-conversion-utility.html).
 
  **Note:** To download the proper version of each software, refer to
 [Compatibility Considerations](./Compatibility-Considerations).
