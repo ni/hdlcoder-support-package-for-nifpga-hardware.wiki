@@ -16,5 +16,7 @@ The following NI FPGA hardware are supported:
 -   PXIe-7866
 -   PXIe-7867R
 -   PXIe-7868R
+-   PXIe-7890 (Early Access)
+-   PXIe-7891 (Early Access)
 
 </div>
