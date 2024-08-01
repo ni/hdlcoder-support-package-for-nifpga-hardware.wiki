@@ -12,7 +12,7 @@ activate [all required software](./Installation-Instructions).
     `hdlsetuplabviewversion(“<LabVIEWVersion>”)`
 
     **Note:** An example of a valid command is
-    `hdlsetuplabviewversion("2023")`.
+    `hdlsetuplabviewversion("2024")`.
     
     **Tip:** The `hdlsetuplabviewversion` function changes the system
     path and system environment variables for only the current MATLAB®
