@@ -6,8 +6,8 @@ Coder™](https://mathworks.com/products/hdl-coder.html).
 
 Install [LabVIEW Full or Professional Development Systems](https://www.ni.com/en-us/support/downloads/software-products/download.labview.html)
 , [LabVIEW FPGA Module](https://www.ni.com/en-us/support/downloads/software-products/download.labview-fpga-module.html),
-[NI R Series Multifunction RIO LabVIEW Support](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html), [FlexRio](https://www.ni.com/en-in/support/downloads/drivers/download.flexrio.html) and [IP to FPGA Conversion
-Utility](https://www.ni.com/en-us/support/downloads/software-products/download.ip-to-fpga-conversion-utility.html).
+[IP to FPGA Conversion
+Utility](https://www.ni.com/en-us/support/downloads/software-products/download.ip-to-fpga-conversion-utility.html), [NI R Series Multifunction RIO LabVIEW Support](https://www.ni.com/en-us/support/downloads/drivers/download.ni-r-series-multifunction-rio.html) and [FlexRio](https://www.ni.com/en-in/support/downloads/drivers/download.flexrio.html).
 
  **Note:** To download the proper version of each software, refer to
 [Compatibility Considerations](./Compatibility-Considerations).
